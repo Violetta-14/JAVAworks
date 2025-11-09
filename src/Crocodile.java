@@ -1,5 +1,5 @@
 public class Crocodile extends Amphibians implements IWalk, ISwim, ISpeak {
-    
+
     public void walk(){
         System.out.println("Crocodile walk");
     }
