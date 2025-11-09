@@ -10,7 +10,6 @@ public class Main {
         System.out.println(Bambi.herbivorous);
         System.out.println(Bambi.numEnclosure);
         System.out.println(Bambi.caretaker);
-        
         Bambi.walk();
         Bambi.run();
         Bambi.speak();
